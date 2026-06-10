@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /reception
+Disallow: /admin
+Disallow: /table/
